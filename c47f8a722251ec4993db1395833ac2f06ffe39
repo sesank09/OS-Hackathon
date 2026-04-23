@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 7f344521a812de76c9d8a91eba21ee42a31df205 InnovationLabs619 <charansaitej619@gmail.com> 1775113676 +0530	commit (initial): Initial commit for Secure E2EE Chat with Blockchain and Supabase
+7f344521a812de76c9d8a91eba21ee42a31df205 7f344521a812de76c9d8a91eba21ee42a31df205 InnovationLabs619 <charansaitej619@gmail.com> 1775113676 +0530	Branch: renamed refs/heads/master to refs/heads/main
+7f344521a812de76c9d8a91eba21ee42a31df205 7f344521a812de76c9d8a91eba21ee42a31df205 InnovationLabs619 <charansaitej619@gmail.com> 1775114017 +0530	Branch: renamed refs/heads/main to refs/heads/main
+7f344521a812de76c9d8a91eba21ee42a31df205 09e3cbdd872d39d6b07803cd7dd99fbaf6893208 InnovationLabs619 <charansaitej619@gmail.com> 1775114017 +0530	commit: Full secure E2EE Chat App with Blockchain and Supabase
+09e3cbdd872d39d6b07803cd7dd99fbaf6893208 7a9e9771bc6817d6d67bf0bb6c8d42d2e3acfd8c InnovationLabs619 <charansaitej619@gmail.com> 1775530713 +0530	commit: Fix message decryption and wrap AES key with both sender and receiver public keys
